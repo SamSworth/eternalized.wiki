@@ -9,7 +9,8 @@ Brief summary:
 **Copy restriction** - unlimited copies of any legal card.    
  
 **Legality list** - cards must be legal in all the following formats: Pioneer; Modern; Legacy; Vintage; Pauper Old School 93/94; Premodern.     
-At time of writing this is 24 cards including the original five basic lands.     
+
+(At time of writing this is 24 cards including the original five basic lands.)    
 
 [Scryfall link for all _currently_ legal cards.](https://scryfall.com/search?q=legal%3Aoldschool+legal%3Apioneer+legal%3Amodern+legal%3Alegacy+legal%3Avintage++legal%3Apauper++legal%3Apremodern&order=name&as=grid&unique=cards)
 
