@@ -13,3 +13,4 @@ This is an informal page that I will add any/all cards I see or others suggest t
 * Dandân
 * Flying Men
 * Earthbind
+* Kobold Taskmaster
