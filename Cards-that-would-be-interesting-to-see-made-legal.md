@@ -7,3 +7,4 @@ This is an informal page that I will add any/all cards I see or others suggest t
 * Air Elemental
 * Lightning Bolt (pls god no)
 * Chain Lightning (probably just as bad)
+* Counterspell (might be more terminal than bolt for the format)
