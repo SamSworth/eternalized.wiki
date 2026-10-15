@@ -12,3 +12,4 @@ This is an informal page that I will add any/all cards I see or others suggest t
 * Invisibility
 * Dandân
 * Flying Men
+* Earthbind
